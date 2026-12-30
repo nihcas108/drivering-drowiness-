@@ -1,9 +1,11 @@
 .venv/
+venv/
 __pycache__/
 *.pyc
 .vscode/
 data/
 models/*.pt
 models/*.onnx
+models/*.tflite
 output/
 .env
